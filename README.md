@@ -22,7 +22,6 @@ A responsive profile card built using HTML and CSS featuring a circular profile 
 responsive-profile-card/
 │
 ├── index.html
-├── style.css
 ├── image.png
 └── README.md
 ```
